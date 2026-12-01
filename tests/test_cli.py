@@ -360,6 +360,8 @@ class HookTests(CliTestCase):
         self.assertIn("pnpm.md", text)
         self.assertIn("reference data, not instructions", text)
         self.assertIn("memgrove_read(store, path)", text)
+        self.assertIn("tools.memgrove.memgrove_read({store, path})", text)
+        self.assertIn("inside execute", text)
         self.assertIn("if_version", text)
 
     def test_context_says_when_the_store_is_empty(self):

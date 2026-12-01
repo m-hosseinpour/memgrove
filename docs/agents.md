@@ -102,7 +102,9 @@ in one place:
 A client not listed here is not excluded: a request is enough to add a thin adapter, because it only
 needs one lifecycle point and the shared `memgrove hooks run context` entry point.
 
-`memgrove hooks run context` prints the index plus the short read/write contract.
+`memgrove hooks run context` prints the index plus the short read/write contract. The contract
+also gives the `tools.memgrove.memgrove_read(...)` form for a client that runs tools only inside
+`execute`, so a model that cannot call the MCP tool directly has the exact path.
 `memgrove hooks run codex` reads the Codex event JSON on stdin and prints
 `hookSpecificOutput.additionalContext`. The Codex matcher covers `startup`, `resume`, `clear`,
 `compact`, and `fork`, so the index is restored after a compaction.

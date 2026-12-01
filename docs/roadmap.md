@@ -5,6 +5,15 @@ rejected live in [`design.md`](design.md); the evidence behind them in [`researc
 Versions before 0.4.0 were not tagged, so those sections group the work by the version in the code
 at the end of each phase.
 
+## 0.5.2 — the hook contract names the execute form (2026-12-01)
+
+- The index hook's read contract now also gives the
+  `tools.memgrove.memgrove_read({store, path})` form for a client that exposes MCP tools only
+  inside `execute`. A model that cannot call the MCP tool directly has the exact path instead of
+  guessing a bare name.
+- No store, CLI or MCP tool call/result changed; the hook text and its documentation are the only
+  user-visible difference.
+
 ## 0.5.1 — invite hooks for other clients (2026-11-27)
 
 - README and docs now say that Claude Code, DSH and any other MCP client can get an index hook on
