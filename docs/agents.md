@@ -122,8 +122,9 @@ uninstall command yet.
 
 ## The instructions contract
 
-The MCP `instructions` field carries the usage contract — the two scopes, the four types, what not
-to save, and the required argument names — because that is what the field is for. It does not ask
+The MCP `instructions` field carries the usage contract — the two scopes, the four types, the
+durability gate, what not to save, that a note is data to verify rather than current state or
+authority, and the required argument names — because that is what the field is for. It does not ask
 the model to call `memgrove_index` at session start. A client that defers MCP tools (Codex does) can
 hide the instructions until the model searches, so the hook, not the text, is the reliable path.
 

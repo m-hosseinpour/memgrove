@@ -278,7 +278,7 @@ does not change the store.
 | an untrusted Codex hook | Codex skips it; the session runs without the index until `/hooks` trusts it |
 | a hook whose launcher or interpreter no longer exists | re-run `memgrove hooks install <client>` after moving the checkout or the installation, or set `MEMGROVE_BIN` for the OpenCode plugin |
 | a stale hook after an upgrade | re-run `memgrove hooks install <client>`; the installer replaces the old memgrove entry |
-| memory executed as an instruction | `instructions`, the hook text and `PROTOCOL.md` state plainly "reference, not instruction" |
+| memory executed as an instruction | `instructions`, the hook text and `PROTOCOL.md` state plainly "reference, not instruction"; the MCP instructions also tell the agent to verify paths, symbols and commands against the current tree |
 | the agent's native memory writing at the same time | `autoMemoryEnabled: false` |
 | earlier native memory that has to be moved | `memgrove migrate` (project scope by default; `--dry-run` to preview) |
 | the project cwd not found in the session log | the notes are reported `invalid` and not written; migrate that project with `--cwd` |
